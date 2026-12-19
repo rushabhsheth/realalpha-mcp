@@ -1,4 +1,6 @@
 # Real Alpha MCP server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-rushabhsheth-realalpha-mcp-54a76243/badge.svg)](https://www.tensorblock.co/mcp/servers/github-rushabhsheth-realalpha-mcp-54a76243)
+
 
 **Ask your AI what AI leaders actually said.** [Real Alpha](https://realalpha.app) cuts the minutes worth hearing from long interviews with the people building AI: founders, CEOs and researchers on shows like Lenny's Podcast, Dwarkesh Podcast, No Priors and BG2. This MCP server lets Claude, ChatGPT, Cursor, VS Code or any other assistant search those moments, and gives every answer the speaker, the show, the date, their own words and the page to cite.
 
